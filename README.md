@@ -14,6 +14,9 @@ OpenAI function calling을 프레임워크 없이 직접 구현해 도구 선택
 
 
 
+https://github.com/user-attachments/assets/4b363851-108d-4fbf-b91b-c1bd7c4612a6
+
+
 
 ---
 
