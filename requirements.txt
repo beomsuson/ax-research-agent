@@ -1,0 +1,10 @@
+  openai
+  tavily-python
+  streamlit
+  langchain
+  langchain-community
+  langchain-openai
+  faiss-cpu
+  pymupdf
+  rank_bm25
+  kiwipiepy

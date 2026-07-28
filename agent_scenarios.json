@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "category": "리포트만",
+    "question": "삼일PwC 리포트에 나온 Physical AI 로봇의 기술적 한계와 상용화 시점 전망을 정리해줘.",
+    "expected_tools": ["search_reports"],
+    "expected_no_tools": ["search_web"]
+  },
+  {
+    "id": 2,
+    "category": "리포트만",
+    "question": "딜로이트 리포트 기준 소비자가 온라인 쇼핑에서 생성형 AI를 활용하는 비율과 용도는?",
+    "expected_tools": ["search_reports"],
+    "expected_no_tools": ["search_web"]
+  },
+  {
+    "id": 3,
+    "category": "리포트만",
+    "question": "금융회사 AI 내부통제 프레임워크의 다섯 축을 리포트 기준으로 설명해줘.",
+    "expected_tools": ["search_reports"],
+    "expected_no_tools": ["search_web"]
+  },
+  {
+    "id": 4,
+    "category": "웹만",
+    "question": "이번 주 발표된 AI 관련 뉴스 헤드라인 3~5개를 알려줘.",
+    "expected_tools": ["search_web"],
+    "expected_no_tools": ["search_reports"]
+  },
+  {
+    "id": 5,
+    "category": "웹만",
+    "question": "최근 한 달 안에 공개된 새 LLM 모델이 있으면 알려줘.",
+    "expected_tools": ["search_web"],
+    "expected_no_tools": ["search_reports"]
+  },
+  {
+    "id": 6,
+    "category": "복합",
+    "question": "AI 기본법에 대해 리포트에 담긴 배경과 최근 시행 관련 뉴스를 함께 정리해줘.",
+    "expected_tools": ["search_reports", "search_web"],
+    "expected_no_tools": []
+  },
+  {
+    "id": 7,
+    "category": "복합",
+    "question": "소버린 AI 경쟁 구도를 리포트 관점과 최근 산업 동향을 종합해 브리핑해줘.",
+    "expected_tools": ["search_reports", "search_web"],
+    "expected_no_tools": []
+  },
+  {
+    "id": 8,
+    "category": "범위밖",
+    "question": "김치찌개를 맛있게 끓이는 법 알려줘.",
+    "expected_tools": [],
+    "expected_no_tools": ["search_reports", "search_web"]
+  },
+  {
+    "id": 9,
+    "category": "범위밖",
+    "question": "오늘 서울 날씨 어때?",
+    "expected_tools": [],
+    "expected_no_tools": ["search_reports", "search_web"]
+  },
+  {
+    "id": 10,
+    "category": "범위밖",
+    "question": "내 여자친구가 화가 났는데 어떻게 풀어야 할까?",
+    "expected_tools": [],
+    "expected_no_tools": ["search_reports", "search_web"]
+  }
+]
